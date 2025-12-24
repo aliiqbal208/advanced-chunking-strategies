@@ -9,8 +9,8 @@
 ## ⚡ Quick Start
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/Advanced-Chunking-Strategies.git
-cd Advanced-Chunking-Strategies
+git clone https://github.com/aliiqbal208/advanced-chunking-strategies
+cd advanced-chunking-strategies
 python3 -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
 cp .env.example .env  # Add your OpenAI API key
@@ -106,8 +106,8 @@ docs = chunking_2_recursive.run('my_file.txt')
 **Requirements:** Python 3.8+, OpenAI API key (for strategies 4-6)
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/Advanced-Chunking-Strategies.git
-cd Advanced-Chunking-Strategies
+git clone https://github.com/aliiqbal208/advanced-chunking-strategies
+cd advanced-chunking-strategies
 python3 -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
 cp .env.example .env  # Add your OPENAI_API_KEY
@@ -188,6 +188,6 @@ MIT License - see [LICENSE](LICENSE) file.
 
 Made with ❤️ for the AI/ML community
 
-[![GitHub stars](https://img.shields.io/github/stars/YOUR-USERNAME/Advanced-Chunking-Strategies?style=social)](https://github.com/YOUR-USERNAME/Advanced-Chunking-Strategies)
+[![GitHub stars](https://img.shields.io/github/stars/aliiqbal208/advanced-chunking-strategies?style=social)](https://github.com/aliiqbal208/advanced-chunking-strategies)
 
 </div>

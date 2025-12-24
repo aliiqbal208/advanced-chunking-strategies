@@ -248,6 +248,8 @@ def agentic_chunking():
     print(text_propositions[:10])
 
     from agentic_chunker import AgenticChunker
+import utils.transport
+import utils.session
     ac = AgenticChunker()
     ac.add_propositions(text_propositions)
     print(ac.pretty_print_chunks())
